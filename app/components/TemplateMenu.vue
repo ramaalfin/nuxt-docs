@@ -1,6 +1,7 @@
 <template>
   <UDropdownMenu
     v-slot="{ open }"
+    :default-open="false"
     :modal="false"
     :items="[{
       label: 'Starter',

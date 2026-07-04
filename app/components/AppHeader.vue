@@ -65,6 +65,7 @@ const { header } = useAppConfig()
     <template #body>
       <UContentNavigation
         highlight
+        :default-open="false"
         :navigation="navigation"
       />
     </template>

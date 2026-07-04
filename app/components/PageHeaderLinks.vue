@@ -58,6 +58,7 @@ async function copyPage() {
       @click="copyPage"
     />
     <UDropdownMenu
+      :default-open="false"
       :items="items"
       :content="{
         align: 'end',
