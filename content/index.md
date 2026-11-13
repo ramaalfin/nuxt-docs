@@ -78,74 +78,74 @@ Mastery Pillars
 #features
   :::u-page-feature
   ---
+  icon: i-lucide-book-open
+  to: /concepts
+  ---
+  #title
+  Vue/Nuxt Concepts
+
+  #description
+  51 halaman konsep Vue & Nuxt, diurutkan mengikuti roadmap AskVue (#1–82 roadmap.sh/vue).
+  :::
+
+  :::u-page-feature
+  ---
   icon: i-lucide-server
-  to: /4.architecture
+  to: /concepts/software-architecture-patterns
   ---
   #title
   Scalable Architecture
 
   #description
-  System design for 10M+ users, Nuxt Server Components, Micro-frontends, and Edge rendering.
+  Software architecture patterns: micro-frontends, BFF, API Gateway, and event-driven design.
   :::
 
   :::u-page-feature
   ---
   icon: i-lucide-lightbulb
-  to: /5.strategy
+  to: /concepts/engineering-judgment-ai-era
   ---
   #title
   Strategic Decisions
 
   #description
-  RFC processes, Tech Radars, and Architecture Decision Records (ADRs) for large codebases.
+  Engineering judgment di era AI — domain knowledge, technical initiative, dan end-to-end ownership.
   :::
 
   :::u-page-feature
   ---
   icon: i-lucide-users
-  to: /6.leadership
+  to: /concepts/ai-era-engineering-roles
   ---
   #title
   Engineering Leadership
 
   #description
-  Mentoring, engineering ladders, team topologies, and establishing healthy code review cultures.
+  Peran engineer era AI: design sense, product thinking, dan developer sebagai AI orchestrator.
   :::
 
   :::u-page-feature
   ---
   icon: i-lucide-rocket
-  to: /7.production
+  to: /concepts/system-design-fundamentals
   ---
   #title
   Production Systems
 
   #description
-  Shipping with 99.9% reliability, CI/CD pipelines, advanced testing, and observability.
-  :::
-
-  :::u-page-feature
-  ---
-  icon: i-lucide-cpu
-  to: /8.innovation
-  ---
-  #title
-  Innovation & Emerging Tech
-
-  #description
-  WebAssembly in Vue, AI agent integrations, Nuxt LLMs, and Vercel AI SDK.
+  System design fundamentals: distributed systems, CAP theorem, load balancing, dan caching.
   :::
 
   :::u-page-feature
   ---
   icon: i-lucide-folder-git-2
-  to: /7.projects
+  to: /concepts/cases/crud
   ---
   #title
   Projects & Deliverables
 
   #description
-  Completed projects like the highly robust, Zod-powered Type-Safe Form Library.
+  Studi kasus CRUD nyata: modal tambah/edit/hapus, data fetching, dan Pinia store.
   :::
 ::
 

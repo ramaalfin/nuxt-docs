@@ -60,11 +60,11 @@ export default defineNuxtConfig({
 
   llms: {
     domain: 'https://docs-template.nuxt.dev/',
-    title: 'Nuxt Docs Template',
-    description: 'A template for building documentation with Nuxt UI and Nuxt Content.',
+    title: 'Principal FE Mastery',
+    description: 'Nuxt 4 / Vue 3 Principal Frontend Mastery — concepts, roadmap, and case studies.',
     full: {
-      title: 'Nuxt Docs Template - Full Documentation',
-      description: 'This is the full documentation for the Nuxt Docs Template.'
+      title: 'Principal FE Mastery - Full Documentation',
+      description: 'This is the full documentation for Principal FE Mastery.'
     },
     sections: [
       {
@@ -75,17 +75,17 @@ export default defineNuxtConfig({
         ]
       },
       {
-        title: 'Essentials',
+        title: 'Concepts',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/essentials%' }
+          { field: 'path', operator: 'LIKE', value: '/concepts%' }
         ]
       }
     ]
   },
 
   mcp: {
-    name: 'Docs template'
+    name: 'Principal FE Mastery'
   },
 
   ogImage: {
