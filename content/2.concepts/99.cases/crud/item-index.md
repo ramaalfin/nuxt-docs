@@ -297,4 +297,4 @@ onMounted(fetchItems)
 - `@closed` — Menutup modal secara eksplisit dari sisi induk saat emit event `closed`.
 ```
 
-Perbandingan mendalam antara kedua gaya ada di [options-api-vs-composition](/concepts/options-api-vs-composition) dan [composition-api](/concepts/composition-api).
+Perbandingan mendalam antara kedua gaya ada di [options-api-vs-composition](/concepts/learning/options-api-vs-composition) dan [composition-api](/concepts/learning/composition-api).

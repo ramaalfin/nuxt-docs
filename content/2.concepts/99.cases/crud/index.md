@@ -178,7 +178,7 @@ export const itemApi = {
 - `apiClient.post('/items', payload)` — Axios otomatis mengatur header `Content-Type: application/json` dan mengubah objek menjadi JSON, tidak perlu `JSON.stringify` manual.
 - Lebih ringkas dan cocok untuk proyek yang sudah memasang Axios sebagai dependensi.
 
-Detail interceptor (refresh token JWT, single-flight, error global) ada di [axios-interceptors](/concepts/axios-interceptors).
+Detail interceptor (refresh token JWT, single-flight, error global) ada di [axios-interceptors](/concepts/learning/axios-interceptors).
 
 ## Router (Vue Router)
 
@@ -201,7 +201,7 @@ export const router = createRouter({
 - `createWebHistory()` — Menggunakan history mode HTML5 (URL bersih tanpa `#`).
 - `routes` — Mendefinisikan satu route: path `/` (halaman utama) menggunakan komponen `ItemIndex.vue`. Jika ingin halaman terpisah untuk tambah/edit/detail, tambahkan route baru di sini.
 
-Jika ingin halaman terpisah (bukan modal), tambahkan route untuk `/items/create`, `/items/:id/edit`, dan `/items/:id/detail`. Lihat routing lengkap di [nuxt-routing-middleware](/concepts/nuxt-routing-middleware) (Nuxt) atau dokumentasi Vue Router resmi.
+Jika ingin halaman terpisah (bukan modal), tambahkan route untuk `/items/create`, `/items/:id/edit`, dan `/items/:id/detail`. Lihat routing lengkap di [nuxt-routing-middleware](/concepts/learning/nuxt-routing-middleware) (Nuxt) atau dokumentasi Vue Router resmi.
 
 ## Routing ke Konsep & Sumber Terkait
 
@@ -209,17 +209,17 @@ Berikut adalah peta halaman wiki yang relevan dengan implementasi di atas:
 
 | Aspek CRUD | Halaman Wiki | Keterangan |
 |------------|-------------|------------|
-| Perbandingan gaya API | [options-api-vs-composition](/concepts/options-api-vs-composition) | Options API vs Composition API lengkap |
-| Composition API detail | [composition-api](/concepts/composition-api) | `setup()`, `<script setup>`, composables |
-| Reaktivitas state | [reactivity-fundamentals](/concepts/reactivity-fundamentals) | `ref`, `reactive`, `computed`, `watch` |
-| Lifecycle fetch data | [lifecycle-hooks](/concepts/lifecycle-hooks) | `created`/`onMounted` untuk fetch awal |
-| Pola fetch API | [data-fetching-patterns](/concepts/data-fetching-patterns) | REST, fetch native, `$fetch`, useFetch |
-| Komunikasi parent-child | [component-events](/concepts/component-events) | `$emit`, `defineEmits`, `v-model:show` |
-| Props validasi | [props](/concepts/props) | Deklarasi props, type, default, required |
-| Modal portal | [teleport-dynamic-components](/concepts/teleport-dynamic-components) | `<teleport>` untuk popup di body |
-| SFC structure | [single-file-components](/concepts/single-file-components) | `<template>`, `<script>`, `<style>` |
-| State global (Pinia) | [pinia-state-management](/concepts/pinia-state-management) | Store global untuk data yang dibuka banyak komponen |
-| HTTP client (Axios) | [axios-interceptors](/concepts/axios-interceptors) | Instance Axios + interceptor auth & error handling |
+| Perbandingan gaya API | [options-api-vs-composition](/concepts/learning/options-api-vs-composition) | Options API vs Composition API lengkap |
+| Composition API detail | [composition-api](/concepts/learning/composition-api) | `setup()`, `<script setup>`, composables |
+| Reaktivitas state | [reactivity-fundamentals](/concepts/learning/reactivity-fundamentals) | `ref`, `reactive`, `computed`, `watch` |
+| Lifecycle fetch data | [lifecycle-hooks](/concepts/learning/lifecycle-hooks) | `created`/`onMounted` untuk fetch awal |
+| Pola fetch API | [data-fetching-patterns](/concepts/learning/data-fetching-patterns) | REST, fetch native, `$fetch`, useFetch |
+| Komunikasi parent-child | [component-events](/concepts/learning/component-events) | `$emit`, `defineEmits`, `v-model:show` |
+| Props validasi | [props](/concepts/learning/props) | Deklarasi props, type, default, required |
+| Modal portal | [teleport-dynamic-components](/concepts/learning/teleport-dynamic-components) | `<teleport>` untuk popup di body |
+| SFC structure | [single-file-components](/concepts/learning/single-file-components) | `<template>`, `<script>`, `<style>` |
+| State global (Pinia) | [pinia-state-management](/concepts/learning/pinia-state-management) | Store global untuk data yang dibuka banyak komponen |
+| HTTP client (Axios) | [axios-interceptors](/concepts/learning/axios-interceptors) | Instance Axios + interceptor auth & error handling |
 
 ## Catatan Penting (Pitfall)
 

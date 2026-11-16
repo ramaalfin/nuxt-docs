@@ -120,4 +120,4 @@ await store.fetchItems()
 
 - Di `<script setup>`, cukup panggil `useItemStore()` sekali di tingkat atas, lalu akses `store.items`, `store.loading`, dll. langsung di template karena Pinia state otomatis di-unwrap oleh Vue.
 
-Pinia cocok untuk skala menengah-ke-besar atau saat banyak halaman perlu state data yang sama. Detail: [pinia-state-management](/concepts/pinia-state-management).
+Pinia cocok untuk skala menengah-ke-besar atau saat banyak halaman perlu state data yang sama. Detail: [pinia-state-management](/concepts/learning/pinia-state-management).

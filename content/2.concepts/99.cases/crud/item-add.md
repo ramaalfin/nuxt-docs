@@ -180,4 +180,4 @@ function close() {
 
 Template identik dengan versi Options API di atas. Karena menggunakan `<script setup>`, variabel `form` dan `submitting` dapat diakses langsung di template tanpa `this`, dan `ref` otomatis di-unwrap oleh Vue.
 
-Catatan penting: di Options API, semua properti state **wajib dideklarasi di `data()`** (misal `name: ''`) agar Vue tahu dan membuatnya reaktif. Lihat aturan lengkap di [options-api-vs-composition](/concepts/options-api-vs-composition) bagian `data()` dan [reactivity-fundamentals](/concepts/reactivity-fundamentals).
+Catatan penting: di Options API, semua properti state **wajib dideklarasi di `data()`** (misal `name: ''`) agar Vue tahu dan membuatnya reaktif. Lihat aturan lengkap di [options-api-vs-composition](/concepts/learning/options-api-vs-composition) bagian `data()` dan [reactivity-fundamentals](/concepts/learning/reactivity-fundamentals).

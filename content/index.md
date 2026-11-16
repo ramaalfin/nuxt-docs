@@ -91,7 +91,7 @@ Mastery Pillars
   :::u-page-feature
   ---
   icon: i-lucide-server
-  to: /concepts/software-architecture-patterns
+  to: /concepts/beyond-the-roadmap/software-architecture-patterns
   ---
   #title
   Scalable Architecture
@@ -103,7 +103,7 @@ Mastery Pillars
   :::u-page-feature
   ---
   icon: i-lucide-lightbulb
-  to: /concepts/engineering-judgment-ai-era
+  to: /concepts/beyond-the-roadmap/engineering-judgment-ai-era
   ---
   #title
   Strategic Decisions
@@ -115,7 +115,7 @@ Mastery Pillars
   :::u-page-feature
   ---
   icon: i-lucide-users
-  to: /concepts/ai-era-engineering-roles
+  to: /concepts/beyond-the-roadmap/ai-era-engineering-roles
   ---
   #title
   Engineering Leadership
@@ -127,7 +127,7 @@ Mastery Pillars
   :::u-page-feature
   ---
   icon: i-lucide-rocket
-  to: /concepts/system-design-fundamentals
+  to: /concepts/beyond-the-roadmap/system-design-fundamentals
   ---
   #title
   Production Systems
