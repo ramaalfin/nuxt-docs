@@ -1,0 +1,114 @@
+# Principal FE Mastery
+
+> Nuxt 4 / Vue 3 Principal Frontend Mastery — concepts, roadmap, case studies, dan design system untuk proyek freelance.
+
+## Documentation Sets
+
+- [Principal FE Mastery - Full Documentation](https://ramaalfin.github.io/nuxt-docs/llms-full.txt): This is the full documentation for Principal FE Mastery.
+
+## Getting Started
+
+- [Introduction](https://ramaalfin.github.io/nuxt-docs/raw/getting-started.md): Principal FE Mastery — dokumentasi belajar Vue/Nuxt dan design system untuk proyek freelance.
+- [Instalasi](https://ramaalfin.github.io/nuxt-docs/raw/getting-started/installation.md): Memasang design system ke proyek Nuxt — token, komponen, dan mapping Tailwind/shadcn.
+- [Panduan dokumentasi](https://ramaalfin.github.io/nuxt-docs/raw/getting-started/usage.md): Cara memakai dokumentasi ini — navigasi, pencarian, ekspor AI (llms.txt/MCP), dan kontribusi.
+
+## Concepts
+
+- [Concepts](https://ramaalfin.github.io/nuxt-docs/raw/concepts.md): Peta konsep Vue/Nuxt yang diurutkan mengikuti roadmap AskVue (roadmap.sh/vue) — 51 halaman konsep + studi kasus CRUD.
+- [Vue Template Compilation](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/template-compilation.md)
+- [Template Syntax](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/template-syntax.md)
+- [Vue Template Fundamentals](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-template-fundamentals.md)
+- [Event Handling](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/event-handling.md)
+- [Component Events](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/component-events.md)
+- [Component v-model](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/component-v-model.md)
+- [Reactivity Fundamentals — Ref, Reactive, Computed, Watchers](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/reactivity-fundamentals.md)
+- [Lifecycle Hooks](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/lifecycle-hooks.md)
+- [Single-File Components (SFC)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/single-file-components.md)
+- [Fallthrough Attributes (Attribute Inheritance)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/fallthrough-attributes.md)
+- [Component Registration](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/component-registration.md)
+- [Props](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/props.md)
+- [Slots](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/slots.md)
+- [Provide / Inject](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/provide-inject.md)
+- [Global Properties](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/global-properties.md)
+- [Async Components](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/async-components.md)
+- [Directives](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/template-directives.md)
+- [Custom Directives](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/custom-directives.md)
+- [Composition API](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/composition-api.md)
+- [Options API vs Composition API](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/options-api-vs-composition.md)
+- [Data Fetching Patterns](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/data-fetching-patterns.md)
+- [Axios Interceptors — Instance, Request/Response Hook, Refresh Token JWT](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/axios-interceptors.md)
+- [GraphQL with Vue — Apollo Client & vue-apollo v4](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/graphql-with-vue.md)
+- [TanStack Vue Query — Cache Server State dengan queryKey](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-query.md)
+- [Forms & Validasi — v-model, Form Handling, VeeValidate + Zod](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/forms-validation.md)
+- [CRUD Data Management — Ringkasan](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/crud-data-management.md): Implementasi detail CRUD lengkap (tabel index, tambah, edit, detail, hapus via modal) telah dipindah ke folder kasus:
+- [State Management & Pinia — konsep state global, defineStore, SSR](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/pinia-state-management.md)
+- [Vue Progressive Framework](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-progressive-framework.md)
+- [Vue Router & Nuxt Routing — SPA Routing, Navigation Guards, File-Based Routing, Middleware](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/nuxt-routing-middleware.md)
+- [Nuxt SSR & Plugins](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/nuxt-ssr-plugins.md)
+- [Tailwind CSS — utility-first styling, v4 di Nuxt, pola komponen Vue](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/tailwind-css.md)
+- [Transisi & Animasi — Transition, TransitionGroup, hooks JS, animasi list](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-transitions.md)
+- [Teleport & komponen dinamis — modal portal, <component :is>, KeepAlive](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/teleport-dynamic-components.md)
+- [Performa Vue — v-memo, list besar, reaktivitas dangkal, analisis bundle](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-performance.md)
+- [Debugging Vue & Nuxt — Vue DevTools, error/warn handler, logging, profil](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-debugging.md)
+- [Error Handling di Vue](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/error-handling.md)
+- [Testing Vue — Vitest, Vue Testing Library, Playwright, pola mock Nuxt](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vue-testing.md)
+- [VueUse — composable siap pakai: debounce, events, storage, SSR-safe](https://ramaalfin.github.io/nuxt-docs/raw/concepts/learning/vueuse.md)
+- [Peran Engineer Era AI: Design, Product, FDE, Systems](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/ai-era-engineering-roles.md)
+- [Caching Strategies & Data Partitioning](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/caching-and-partitioning.md)
+- [Company-Specific Knowledge Trap (Aturan 5–7 Tahun)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/company-knowledge-trap.md)
+- [Developer sebagai AI Orchestrator (Peran Baru Frontend)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/developer-as-ai-orchestrator.md)
+- [Domain Knowledge over Tech Stack](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/domain-knowledge-over-tech-stack.md)
+- [End-to-End Ownership (Melawan Red Tape)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/end-to-end-ownership.md)
+- [Engineering Judgment di Era AI (Anti Paper Tiger)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/engineering-judgment-ai-era.md)
+- [Frontend → Full-Stack Transition (Era AI)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/frontend-to-fullstack-transition.md)
+- [Fundamentals Depth untuk Interview Senior](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/fundamentals-depth-interviews.md)
+- [Software Architecture Patterns (Micro-frontends, BFF, API Gateway, Event-Driven)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/software-architecture-patterns.md): Empat pola arsitektur yang umum dipakai dalam sistem perangkat lunak modern, terutama di era microservices dan front-end yang kompleks: micro-frontends, BFF (Backend for Frontend), API Gateway, dan event-driven. Halaman ini membahas masing-masing pola secara detail, kapan pakai, trade-off, serta hubungan antar pola — disusun sebagai referensi untuk desain sistem dan wawancara system design.
+- [SQL vs NoSQL (Termasuk ACID & Indexing)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/sql-vs-nosql.md)
+- [System Design Fundamentals (Distributed Systems, CAP, Load Balancing)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/system-design-fundamentals.md)
+- [Technical Initiative (Tanpa Menunggu Izin)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/beyond-the-roadmap/technical-initiative.md)
+- [CRUD Data Management — Kasus Implementasi](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud.md): Halaman ini adalah kumpulan implementasi CRUD lengkap (Create, Read, Update, Delete) di Vue, disajikan dalam dua gaya API berdampingan: Options API dan Composition API.
+- [CRUD — Modal Tambah Data](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/item-add.md): Modal untuk menambahkan data baru. Digunakan dari halaman index melalui tombol "+ Tambah Data".
+- [CRUD — Modal Konfirmasi Hapus](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/item-delete.md): Modal untuk konfirmasi sebelum menghapus data. Saat konfirmasi, akan memanggil API DELETE /api/items/:id.
+- [CRUD — Modal Detail Data](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/item-detail.md): Modal untuk melihat detail satu item secara read-only. Tidak ada form edit di sini.
+- [CRUD — Modal Edit Data](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/item-edit.md): Modal untuk mengubah data yang sudah ada. Saat dibuka, akan memuat detail item terlebih dahulu melalui API get/:id.
+- [CRUD — Halaman Index / Tabel Data](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/item-index.md): Halaman utama menampilkan daftar data dalam tabel, dengan tombol aksi untuk Detail, Edit, dan Hapus. Semua operasi dibuka dalam modal (popup) sehingga pengguna tidak keluar dari halaman ini.
+- [CRUD — Pinia Store (State Global)](https://ramaalfin.github.io/nuxt-docs/raw/concepts/cases/crud/pinia-store.md): Jika state data perlu diakses oleh banyak komponen (bukan hanya halaman index), pindahkan ke Pinia store agar tidak perlu props / emit naik-turun terlalu banyak.
+
+## Design System
+
+- [Design System](https://ramaalfin.github.io/nuxt-docs/raw/design-system.md): Freelance Design System — fondasi, token, dan komponen untuk proyek web/aplikasi freelance. Terinspirasi SGDS.
+- [Getting started](https://ramaalfin.github.io/nuxt-docs/raw/design-system/getting-started.md): Filosofi design system dan cara memakainya di desain (Figma) dan kode (Nuxt/Tailwind).
+- [Theming](https://ramaalfin.github.io/nuxt-docs/raw/design-system/getting-started/theming.md): Strategi 3 layer token — satu komponen, banyak identitas klien. Override semantic layer per proyek.
+- [Foundations](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations.md): Token & aturan dasar — design tokens, colour, typography, spacing, border, layer, motion, layout.
+- [Design tokens](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/design-tokens.md): Arsitektur 3 layer (primitive → semantic → component) dan daftar lengkap seluruh token design system.
+- [Colour](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/colour.md): Palet neutral, brand, status, dan token semantic — nilai lengkap, kontras, dan aturan pemakaian.
+- [Typography](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/typography.md): Keluarga huruf Inter, skala ukuran 12–48, bobot 300–700, dan aturan line-height.
+- [Spacing](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/spacing.md): Skala 4-point (2–128 px) untuk jarak antarelemen, padding, dan gap layout.
+- [Border](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/border.md): Lebar garis (1/2/4 px) dan radius sudut (4/8/16/full) — karakter bentuk komponen.
+- [Layer](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/layer.md): Elevation/shadow untuk membangun kedalaman antarlayer UI + varian glassmorphism.
+- [Motion](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/motion.md): Durasi (150/250/400 ms) dan easing untuk animasi & transisi yang konsisten.
+- [Layout](https://ramaalfin.github.io/nuxt-docs/raw/design-system/foundations/layout.md): Breakpoint, container, dan grid 12 kolom — kerangka responsif seluruh halaman.
+- [Components](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components.md): Blok UI inti — 10 komponen pertama dengan kerangka halaman seragam ala SGDS.
+- [Button](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/button.md): Tombol untuk aksi — 5 variant, 3 ukuran, state lengkap. Membaca token primary & danger.
+- [WhatsApp CTA](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/whatsapp-cta.md): Tombol konversi khas proyek klien — deep-link wa.me dengan pesan otomatis.
+- [Input](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/input.md): Isian teks form — label, hint, error, state. Fondasi semua bentuk input.
+- [Badge](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/badge.md): Label status & kategori ringkas — 6 variant semantic, ukuran tunggal.
+- [Card](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/card.md): [object Object]
+- [Dialog](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/dialog.md): Jendela konfirmasi & formulir singkat di atas halaman — overlay, fokus terkunci, Escape.
+- [Table](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/table.md): Data baris-kolom untuk katalog & admin — header sticky visual, baris hover, responsif.
+- [Navbar](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/navbar.md): Navigasi atas halaman — brand, tautan utama, dan CTA di ujung.
+- [Footer](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/footer.md): Penutup halaman — kolom tautan, kontak, dan baris hak cipta di atas surface gelap.
+- [Toast](https://ramaalfin.github.io/nuxt-docs/raw/design-system/components/toast.md): Notifikasi singkat non-blocking — sukses/error/warning, auto-dismiss, aria-live.
+- [Blocks](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks.md): Komposisi komponen menjadi seksi halaman siap pakai — hero, CTA, feature, form, stats.
+- [Hero](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks/hero.md): Pembuka halaman — split (8:4) dengan media, atau center untuk pesan tunggal.
+- [CTA band](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks/cta.md): Ajakan bertindak dengan latar brand — full bleed atau contained.
+- [Feature](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks/feature.md): Penjelasan keunggulan dengan media — image left/right, checklist, dan aksi opsional.
+- [Form section](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks/form.md): Form kontak/permintaan dengan panel konteks di sampingnya — konversi lead.
+- [Stats](https://ramaalfin.github.io/nuxt-docs/raw/design-system/blocks/stats.md): Baris angka kepercayaan — 3–4 statistik dengan label singkat.
+- [Templates](https://ramaalfin.github.io/nuxt-docs/raw/design-system/templates.md): Halaman lengkap hasil komposisi blocks — landing, katalog, detail produk.
+- [Landing page](https://ramaalfin.github.io/nuxt-docs/raw/design-system/templates/landing.md): Beranda lengkap — hero, stats, feature, CTA band, footer. Konversi dalam satu gulir.
+- [Katalog](https://ramaalfin.github.io/nuxt-docs/raw/design-system/templates/katalog.md): Daftar produk dengan filter kategori dan grid kartu produk — jantung web katalog.
+- [Detail produk](https://ramaalfin.github.io/nuxt-docs/raw/design-system/templates/detail-produk.md): Halaman produk — breadcrumb, galeri+info, harga, spesifikasi, WhatsApp CTA.
+- [AI](https://ramaalfin.github.io/nuxt-docs/raw/design-system/ai.md): Peran AI dalam design system — dokumentasi terstruktur sebagai source of truth untuk AI agent.
+- [Agent skills](https://ramaalfin.github.io/nuxt-docs/raw/design-system/ai/agent-skills.md): Aturan siap salin untuk AI agent — AGENTS.md / rules file agar output konsisten dengan design system.
+- [Prompt tips](https://ramaalfin.github.io/nuxt-docs/raw/design-system/ai/prompt-tips.md): Pola prompt agar output AI konsisten dengan design system — referensikan sistem, jangan mengarang.
