@@ -1,0 +1,138 @@
+/* ============================================================
+   FREELANCE DESIGN SYSTEM — DESIGN TOKENS
+   Layer 1 (primitive) + Layer 2 (semantic). Prefix: --ds-*
+   Dokumentasi: /design-system/foundations
+   ============================================================ */
+
+:root {
+  /* ---------- LAYER 1: PRIMITIVE ---------- */
+
+  /* Neutral */
+  --ds-gray-000: #FFFFFF;
+  --ds-gray-50: #F7F7F7;
+  --ds-gray-100: #F3F3F3;
+  --ds-gray-200: #DFDFDF;
+  --ds-gray-300: #C6C6C6;
+  --ds-gray-400: #A5A5A5;
+  --ds-gray-500: #868686;
+  --ds-gray-600: #6B6B6B;
+  --ds-gray-700: #525252;
+  --ds-gray-800: #3B3B3B;
+  --ds-gray-900: #2A2A2A;
+  --ds-gray-1000: #1A1A1A;
+  --ds-gray-1100: #0E0E0E;
+
+  /* Brand (default: merah SGDS — override per tema klien) */
+  --ds-brand-100: #FEF0F1;
+  --ds-brand-200: #FDD6D8;
+  --ds-brand-300: #FBADB1;
+  --ds-brand-400: #F88289;
+  --ds-brand-500: #F5424B;
+  --ds-brand-600: #CB2B33;
+  --ds-brand-700: #9E2127;
+  --ds-brand-800: #76191E;
+  --ds-brand-900: #531115;
+
+  /* Status */
+  --ds-green-100: #E3F9ED;
+  --ds-green-600: #0E7C3D;
+  --ds-green-700: #0B5E2F;
+  /* Kuning diturunkan dari base #FCD32B (2026-11-30) */
+  --ds-yellow-100: #FEF2C2;
+  --ds-yellow-200: #FCD32B;
+  --ds-yellow-600: #7A6210;
+  --ds-red-100: #FCF1F1;
+  --ds-red-600: #CF2323;
+  --ds-red-700: #A11B1B;
+  --ds-blue-600: #0269D0;
+  --ds-blue-700: #0151A0;
+
+  /* Typography */
+  --ds-font-family: "Inter", system-ui, sans-serif;
+  --ds-font-weight-light: 300;
+  --ds-font-weight-regular: 400;
+  --ds-font-weight-medium: 500;
+  --ds-font-weight-semibold: 600;
+  --ds-font-weight-bold: 700;
+  --ds-text-xs: 12px;   --ds-leading-xs: 16px;
+  --ds-text-sm: 14px;   --ds-leading-sm: 20px;
+  --ds-text-base: 16px; --ds-leading-base: 24px;
+  --ds-text-lg: 18px;   --ds-leading-lg: 28px;
+  --ds-text-xl: 20px;   --ds-leading-xl: 28px;
+  --ds-text-2xl: 24px;  --ds-leading-2xl: 32px;
+  --ds-text-3xl: 30px;  --ds-leading-3xl: 38px;
+  --ds-text-4xl: 36px;  --ds-leading-4xl: 44px;
+  --ds-text-5xl: 48px;  --ds-leading-5xl: 56px;
+
+  /* Spacing (4-point) */
+  --ds-space-2: 2px;    --ds-space-4: 4px;
+  --ds-space-8: 8px;    --ds-space-12: 12px;
+  --ds-space-16: 16px;  --ds-space-20: 20px;
+  --ds-space-24: 24px;  --ds-space-32: 32px;
+  --ds-space-48: 48px;  --ds-space-64: 64px;
+  --ds-space-96: 96px;  --ds-space-128: 128px;
+
+  /* Border & radius */
+  --ds-border-width-default: 1px;
+  --ds-border-width-medium: 2px;
+  --ds-border-width-strong: 4px;
+  --ds-radius-compact: 4px;
+  --ds-radius-standard: 8px;
+  --ds-radius-expressive: 16px;
+  --ds-radius-full: 9999px;
+
+  /* Layer (shadow) */
+  --ds-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --ds-shadow-md: 0 4px 8px rgba(0, 0, 0, 0.08);
+  --ds-shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --ds-shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.16);
+  --ds-shadow-glass: 0 8px 32px rgba(31, 38, 135, 0.15);
+  --ds-shadow-glass-lg: 0 8px 32px rgba(31, 38, 135, 0.25);
+
+  /* Motion */
+  --ds-duration-fast: 150ms;
+  --ds-duration-base: 250ms;
+  --ds-duration-slow: 400ms;
+  --ds-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ds-ease-emphasized: cubic-bezier(0.3, 0, 0, 1);
+
+  /* Layout */
+  --ds-container-max: 1280px;
+  --ds-grid-gutter: 24px;
+
+  /* ---------- LAYER 2: SEMANTIC (titik override tema) ---------- */
+  --ds-bg-default: var(--ds-gray-000);
+  --ds-bg-alternate: var(--ds-gray-50);
+  --ds-surface-default: var(--ds-gray-000);
+  --ds-surface-raised: var(--ds-gray-100);
+  --ds-color-default: var(--ds-gray-1000);
+  --ds-color-subtle: var(--ds-gray-700);
+  --ds-color-muted: var(--ds-gray-300);
+  --ds-color-inverse: var(--ds-gray-100);
+  --ds-border-color-default: var(--ds-gray-500);
+  --ds-border-color-emphasis: var(--ds-gray-800);
+  --ds-border-color-muted: var(--ds-gray-200);
+  --ds-primary-surface-default: var(--ds-brand-600);
+  --ds-primary-surface-emphasis: var(--ds-brand-700);
+  --ds-primary-bg-muted: var(--ds-brand-100);
+  --ds-primary-color-default: var(--ds-brand-600);
+  --ds-link-color-default: var(--ds-blue-600);
+  --ds-link-color-emphasis: var(--ds-blue-700);
+  --ds-success-surface-muted: var(--ds-green-100);
+  --ds-success-color-default: var(--ds-green-600);
+  --ds-warning-bg-default: var(--ds-yellow-200);
+  --ds-warning-surface-muted: var(--ds-yellow-100);
+  --ds-warning-color-default: var(--ds-yellow-600);
+  --ds-danger-surface-muted: var(--ds-red-100);
+  --ds-danger-color-default: var(--ds-red-600);
+}
+
+/* Contoh override tema klien (lihat /design-system/getting-started/theming):
+   [data-theme='wood'] {
+     --ds-brand-600: #8b5e3c;
+     --ds-bg-default: #fdf8f3;
+     --ds-primary-surface-default: var(--ds-brand-600);
+     --ds-font-family: 'Poppins', sans-serif;
+     --ds-radius-standard: 12px;
+   }
+*/

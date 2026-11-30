@@ -59,9 +59,10 @@ export default defineNuxtConfig({
   },
 
   llms: {
-    domain: 'https://docs-template.nuxt.dev/',
+    // TODO: sesuaikan dengan domain produksi saat deploy (mis. custom domain)
+    domain: 'https://ramaalfin.github.io/nuxt-docs',
     title: 'Principal FE Mastery',
-    description: 'Nuxt 4 / Vue 3 Principal Frontend Mastery — concepts, roadmap, and case studies.',
+    description: 'Nuxt 4 / Vue 3 Principal Frontend Mastery — concepts, roadmap, case studies, dan design system untuk proyek freelance.',
     full: {
       title: 'Principal FE Mastery - Full Documentation',
       description: 'This is the full documentation for Principal FE Mastery.'
@@ -79,6 +80,13 @@ export default defineNuxtConfig({
         contentCollection: 'docs',
         contentFilters: [
           { field: 'path', operator: 'LIKE', value: '/concepts%' }
+        ]
+      },
+      {
+        title: 'Design System',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/design-system%' }
         ]
       }
     ]
